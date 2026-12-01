@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gdorks"
+version = "0.1.0"
+description = "Command-line interface for the GDorks query catalogue"
+authors = [{ name = "Ishan Oshada" }]
+license = "MIT"
+requires-python = ">=3.8"
+readme = "README.md"
+
+[project.scripts]
+gdorks = "gdorks:main"
+
+[project.urls]
+Homepage = "https://github.com/Ishanoshada/GDorks-CLI"
+Repository = "https://github.com/Ishanoshada/GDorks-CLI"
+
+[tool.setuptools]
+packages = ["gdorks"]

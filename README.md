@@ -50,3 +50,6 @@ search queries only with systems you own or are authorized to assess.
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/gdorks-cli)
+
